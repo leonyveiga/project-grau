@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+body {
+    background-color: #d4edda; 
+    color: #8b0000;            
+    font-family: "Comic Sans MS", "Comic Sans", cursive; 
+}
+header {
+    background-color: #ffff00; 
+    color: #d2691e;           
+    text-align: center;       
+    padding: 20px 10px;
+}
+header h1 {
+    margin-bottom: 15px;
+}
+header nav ul {
+    display: flex;            
+    justify-content: center;
+    list-style: none;         
+    gap: 25px;
+}
+header nav ul li:nth-child(1) a { color: #ff6b6b; }
+header nav ul li:nth-child(2) a { color: #4ecdc4; }
+header nav ul li:nth-child(3) a { color: #ffbe0b; }
+header nav ul li:nth-child(4) a { color: #a55eea; }
+
+header nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: all 0.4s ease; 
+}
+header nav ul li:nth-child(1) a:hover { background-color: #ffb3ba; color: #fff; }
+header nav ul li:nth-child(2) a:hover { background-color: #baffc9; color: #fff; }
+header nav ul li:nth-child(3) a:hover { background-color: #bae1ff; color: #fff; }
+header nav ul li:nth-child(4) a:hover { background-color: #e8c4ff; color: #fff; }
+.banner {
+    background-color: #850606; 
+    color: #ffffff;
+    padding: 60px 20px;       
+    text-align: center;       
+}
+.banner h2 {
+    font-size: 3rem;         
+    margin-bottom: 15px;
+}
+.banner p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+}
+.banner button {
+    background-color: #ffffff;
+    color: #850606;
+    font-family: "Comic Sans MS", cursive;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+.banner button:hover {
+    background-color: #ffcccc; 
+    transform: scale(1.05);
+}
+.cursos {
+    display: flex;            
+    justify-content: center;
+    flex-wrap: wrap;          
+    gap: 25px;                
+    padding: 50px 20px;
+}
+.card {
+    background-color: #ffffff; 
+    border-radius: 12px;       
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    padding: 25px;             
+    text-align: center;        
+    width: 280px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card h3 {
+    margin-bottom: 12px;
+    color: #8b0000;
+}
+.card:hover {
+    transform: translateY(-8px) scale(1.03); 
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2); 
+}
+.contato {
+    display: flex;
+    flex-direction: column;
+    align-items: center;      
+    padding: 40px 20px;
+}
+.contato h2 {
+    margin-bottom: 20px;
+}
+form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;       
+    width: 100%;
+    max-width: 450px;          
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+form input, 
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;       
+    border: 2px solid #ccc;
+    border-radius: 8px;        
+    font-family: "Comic Sans MS", cursive;
+}
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #8b0000; 
+    color: #ffffff;
+    font-family: "Comic Sans MS", cursive;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;        
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+form button:hover {
+    background-color: #cc0000; 
+}
+footer {
+    background-color: #002244; 
+    color: #ffffff;            
+    text-align: center;        
+    padding: 25px 20px;        
+    margin-top: 50px;
+}
+}
